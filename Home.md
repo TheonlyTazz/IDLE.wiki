@@ -1,7 +1,7 @@
 # IDLE Wiki
 
-Pack developers can extend IDLE through the [Java add-on API](Addon-Developer-Guide.md) or the
-[KubeJS integration](KubeJS-Integration.md).
+Pack developers can extend IDLE through the [Java add-on API](Addon-Developer-Guide) or the
+[KubeJS integration](KubeJS-Integration).
 
 IDLE 1.2 exposes versioned Java APIs for adding cinematic scenes and landmarks without mixins, camera mutation,
 or JSON files, plus an optional KubeJS integration for modpack-defined landmarks.
@@ -10,13 +10,13 @@ collision, subject retention, detached-camera rendering, and immediate cleanup.
 
 ## Start here
 
-- [Settings](Settings.md) — configuration layout, saving, cancellation, and reset behavior.
-- [Add-on Developer Guide](Addon-Developer-Guide.md) — dependency setup, registration, and a complete first preset.
-- [Preset API Reference](Preset-API-Reference.md) — every API type, pool, tag, transition, and safety field.
-- [Scene Cookbook](Scene-Cookbook.md) — player, terrain, entity, cave, and celestial recipes.
-- [Scene Settings](Scene-Settings.md) — enable built-in and addon scenes individually.
-- [KubeJS Integration](KubeJS-Integration.md) — pack-defined landmarks and safe scene templates.
-- [Versioning and Compatibility](Versioning-and-Compatibility.md) — API version checks and dual-version support.
+- [Settings](Settings) — configuration layout, saving, cancellation, and reset behavior.
+- [Add-on Developer Guide](Addon-Developer-Guide) — dependency setup, registration, and a complete first preset.
+- [Preset API Reference](Preset-API-Reference) — every API type, pool, tag, transition, and safety field.
+- [Scene Cookbook](Scene-Cookbook) — player, terrain, entity, cave, and celestial recipes.
+- [Scene Settings](Scene-Settings) — enable built-in and addon scenes individually.
+- [KubeJS Integration](KubeJS-Integration) — pack-defined landmarks and safe scene templates.
+- [Versioning and Compatibility](Versioning-and-Compatibility) — API version checks and dual-version support.
 
 ## Design contract
 
